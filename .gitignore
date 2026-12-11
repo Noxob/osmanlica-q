@@ -1,4 +1,5 @@
 build/
+dist/
 keyman/build/
 windows/build/
 __pycache__/

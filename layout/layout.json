@@ -1,7 +1,7 @@
 {
   "id": "osmanlica_q",
   "name": "Osmanlıca Q – Fonetik",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "locale": "tr-TR",
   "description": "Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi",
   "keys": [
@@ -11,8 +11,8 @@
     { "id": "K_R", "label": "r", "base": "ر", "shift": "ر", "name": "re" },
     { "id": "K_T", "label": "t", "base": "ت", "shift": "ط", "altgr": "ة", "name": "te / tı" },
     { "id": "K_Y", "label": "y", "base": "ی", "shift": "ی", "altgr": "ى", "name": "ye" },
-    { "id": "K_U", "label": "u", "base": "و", "shift": "و", "name": "vav" },
-    { "id": "K_I", "label": "ı", "base": "ی", "shift": "ی", "name": "ye" },
+    { "id": "K_U", "label": "u", "base": "و", "shift": "ؤ", "name": "vav / hemzeli vav" },
+    { "id": "K_I", "label": "ı", "base": "ی", "shift": "ى", "name": "ye / elif maksure" },
     { "id": "K_O", "label": "o", "base": "و", "shift": "و", "name": "vav" },
     { "id": "K_P", "label": "p", "base": "پ", "shift": "پ", "name": "pe" },
     { "id": "K_LBRKT", "label": "ğ", "base": "غ", "shift": "غ", "name": "gayın" },
@@ -28,14 +28,14 @@
     { "id": "K_K", "label": "k", "base": "ك", "shift": "ق", "name": "kef / kaf" },
     { "id": "K_L", "label": "l", "base": "ل", "shift": "ل", "name": "lam" },
     { "id": "K_COLON", "label": "ş", "base": "ش", "shift": "ش", "name": "şın" },
-    { "id": "K_QUOTE", "label": "i", "base": "ی", "shift": "ی", "name": "ye" },
+    { "id": "K_QUOTE", "label": "i", "base": "ی", "shift": "ئ", "name": "ye / hemzeli ye" },
 
     { "id": "K_Z", "label": "z", "base": "ز", "shift": "ذ", "altgr": "ظ", "name": "ze / zel / zı" },
     { "id": "K_X", "label": "x", "base": "خ", "shift": "خ", "name": "hı" },
     { "id": "K_C", "label": "c", "base": "ج", "shift": "ج", "name": "cim" },
-    { "id": "K_V", "label": "v", "base": "و", "shift": "و", "name": "vav" },
+    { "id": "K_V", "label": "v", "base": "و", "shift": "ؤ", "name": "vav / hemzeli vav" },
     { "id": "K_B", "label": "b", "base": "ب", "shift": "ب", "name": "be" },
-    { "id": "K_N", "label": "n", "base": "ن", "shift": "ن", "name": "nun" },
+    { "id": "K_N", "label": "n", "base": "ن", "shift": "ڭ", "name": "nun / sağır kef" },
     { "id": "K_M", "label": "m", "base": "م", "shift": "م", "name": "mim" },
     { "id": "K_COMMA", "label": "ö", "base": "و", "shift": "و", "name": "vav" },
     { "id": "K_PERIOD", "label": "ç", "base": "چ", "shift": "چ", "name": "çim" }

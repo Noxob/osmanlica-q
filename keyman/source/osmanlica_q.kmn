@@ -5,7 +5,7 @@ store(&COPYRIGHT) 'MIT License, 2026 Osmanlıca Q contributors'
 store(&MESSAGE) 'Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi.'
 store(&TARGETS) 'any'
 store(&LAYOUTFILE) 'osmanlica_q.keyman-touch-layout'
-store(&KEYBOARDVERSION) '0.1.0'
+store(&KEYBOARDVERSION) '0.2.0'
 
 begin Unicode > use(main)
 
@@ -30,9 +30,9 @@ group(main) using keys
 + [SHIFT K_Y] > U+06CC
 + [RALT K_Y] > U+0649
 + [K_U] > U+0648
-+ [SHIFT K_U] > U+0648
++ [SHIFT K_U] > U+0624
 + [K_I] > U+06CC
-+ [SHIFT K_I] > U+06CC
++ [SHIFT K_I] > U+0649
 + [K_O] > U+0648
 + [SHIFT K_O] > U+0648
 + [K_P] > U+067E
@@ -63,7 +63,7 @@ group(main) using keys
 + [K_COLON] > U+0634
 + [SHIFT K_COLON] > U+0634
 + [K_QUOTE] > U+06CC
-+ [SHIFT K_QUOTE] > U+06CC
++ [SHIFT K_QUOTE] > U+0626
 + [K_Z] > U+0632
 + [SHIFT K_Z] > U+0630
 + [RALT K_Z] > U+0638
@@ -72,11 +72,11 @@ group(main) using keys
 + [K_C] > U+062C
 + [SHIFT K_C] > U+062C
 + [K_V] > U+0648
-+ [SHIFT K_V] > U+0648
++ [SHIFT K_V] > U+0624
 + [K_B] > U+0628
 + [SHIFT K_B] > U+0628
 + [K_N] > U+0646
-+ [SHIFT K_N] > U+0646
++ [SHIFT K_N] > U+06AD
 + [K_M] > U+0645
 + [SHIFT K_M] > U+0645
 + [K_COMMA] > U+0648

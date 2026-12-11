@@ -28,6 +28,13 @@ class LayoutTests(unittest.TestCase):
         self.assertEqual(self.keys["k"]["shift"], "ق")
         self.assertEqual(self.keys["h"]["shift"], "ح")
         self.assertEqual(self.keys["e"]["shift"], "آ")
+        self.assertEqual(self.keys["n"]["shift"], "ڭ")
+
+    def test_duplicate_vowel_keys_expose_related_forms(self):
+        self.assertEqual(self.keys["u"]["shift"], "ؤ")
+        self.assertEqual(self.keys["v"]["shift"], "ؤ")
+        self.assertEqual(self.keys["ı"]["shift"], "ى")
+        self.assertEqual(self.keys["i"]["shift"], "ئ")
 
     def test_ottoman_unicode_choices(self):
         self.assertEqual(ord(self.keys["k"]["base"]), 0x0643)  # Arabic kaf

@@ -9,10 +9,13 @@ Bu proje sıfırdan hazırlanmıştır. Ana tasarım ilkesi, sık kullanılan ha
 - `k → ك` (kef), `Shift+k → ق` (kaf)
 - `s → س`, `Shift+s → ث`, `AltGr+s → ص`
 - `ş → ش`, `c → ج`, `ç → چ`, `x → خ`
-- `n → ن`, `q → ڭ` (sağır kef / nazal n)
+- `n → ن`, `Shift+n → ڭ`, `q → ڭ` (sağır kef / nazal n)
 - `ı/i/y → ی`; `o/ö/u/ü/v → و`
+- Yinelenen sesli tuşlarının Shift katmanı aynı ailedeki biçimleri verir: `Shift+u/v → ؤ`, `Shift+i → ئ`, `Shift+ı → ى`
 
 Tam eşleme: [Tuş düzeni](docs/TUS_DUZENI.md)
+
+Kurulum seçeneklerinin ayrıntılı karşılaştırması: [Türkçe kurulum kılavuzu](docs/KURULUM.md)
 
 ## Neden iki çıktı var?
 
