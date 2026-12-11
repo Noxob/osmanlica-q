@@ -21,6 +21,10 @@ class LayoutTests(unittest.TestCase):
         self.assertEqual({key: self.keys[key]["base"] for key in expected}, expected)
 
     def test_related_letters_are_on_modifier_layers(self):
+        self.assertEqual(self.keys["w"]["base"], "ء")
+        self.assertEqual(self.keys["w"]["shift"], "ؤ")
+        self.assertEqual(self.keys["w"]["altgr"], "ئ")
+        self.assertNotIn("shift_altgr", self.keys["w"])
         self.assertEqual(self.keys["s"]["shift"], "ث")
         self.assertEqual(self.keys["s"]["altgr"], "ص")
         self.assertEqual(self.keys["z"]["shift"], "ذ")

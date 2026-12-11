@@ -10,6 +10,7 @@ Bu proje sıfırdan hazırlanmıştır. Ana tasarım ilkesi, sık kullanılan ha
 - `s → س`, `Shift+s → ث`, `AltGr+s → ص`
 - `ş → ش`, `c → ج`, `ç → چ`, `x → خ`
 - `n → ن`, `Shift+n → ڭ`, `q → ڭ` (sağır kef / nazal n)
+- `w → ء`, `Shift+w → ؤ`, `AltGr+w → ئ` (hemze ailesi)
 - `ı/i/y → ی`; `o/ö/u/ü/v → و`
 - Yinelenen sesli tuşlarının Shift katmanı aynı ailedeki biçimleri verir: `Shift+u/v → ؤ`, `Shift+i → ئ`, `Shift+ı → ى`
 
@@ -53,7 +54,7 @@ tools/build-keyman.ps1
 3. Oluşan klasörde `setup.exe` dosyasını çalıştırın.
 4. `Win + Boşluk` ile **Osmanlıca Q - Fonetik** düzenini seçin.
 
-Derlenmiş kurulum paketi GitHub Releases üzerinden yayımlandığında MSKLC gerekmeden doğrudan kurulabilecektir.
+Derlenmiş Windows ZIP paketi [GitHub Releases](https://github.com/Noxob/osmanlica-q/releases) sayfasından indirilip MSKLC olmadan doğrudan kurulabilir.
 
 ## Keyman paketiyle hemen kullanma
 

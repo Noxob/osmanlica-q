@@ -5,7 +5,7 @@
 | Türkçe Q tuşu | Normal | Shift | AltGr | Shift+AltGr | Harf |
 |---|---:|---:|---:|---:|---|
 | `q` | ڭ | ڭ | — | — | sağır kef / nef |
-| `w` | ء | ء | ؤ | ئ | hemze |
+| `w` | ء | ؤ | ئ | — | hemze / hemzeli vav / hemzeli ye |
 | `e` | ا | آ | أ | إ | elif |
 | `r` | ر | ر | — | — | re |
 | `t` | ت | ط | ة | — | te / tı |

@@ -11,7 +11,7 @@ Osmanlıca Q iki farklı biçimde kullanılabilir. Tuş eşlemeleri aynıdır; y
 
 ## Windows: yerel klavye
 
-1. GitHub sürümlerinden `osmanlica-q-windows.zip` dosyasını indirin.
+1. [GitHub sürümlerinden](https://github.com/Noxob/osmanlica-q/releases) `osmanlica-q-windows-<sürüm>.zip` dosyasını indirin.
 2. ZIP dosyasını bir klasöre çıkarın. Kurulum programını doğrudan ZIP içinden çalıştırmayın.
 3. Çıkardığınız klasörde `setup.exe` dosyasını çalıştırın.
 4. Windows yönetici onayı isterse kabul edin.
@@ -19,6 +19,7 @@ Osmanlıca Q iki farklı biçimde kullanılabilir. Tuş eşlemeleri aynıdır; y
 6. **Osmanlıca Q - Fonetik** düzenini seçin.
 
 Klavye listede hemen görünmezse oturumu kapatıp açın veya bilgisayarı yeniden başlatın.
+Önceki bir sürüm kuruluysa yeni paketi çalıştırmadan önce eski sürümü kaldırın.
 
 ### Kaldırma
 
@@ -56,6 +57,7 @@ Mobil düzende alternatif harfler tuşa uzun basılarak seçilir. Rakam ekranın
 - `a → ع`, `e → ا`, `Shift+e → آ`
 - `g → گ`, `ğ → غ`, `k → ك`, `Shift+k → ق`
 - `n → ن`, `Shift+n → ڭ`; ayrıca `q → ڭ`
+- `w → ء`, `Shift+w → ؤ`, `AltGr+w → ئ`
 - `s → س`, `Shift+s → ث`, `AltGr+s → ص`
 - `z → ز`, `Shift+z → ذ`, `AltGr+z → ظ`
 - `u/v → و`, `Shift+u/v → ؤ`

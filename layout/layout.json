@@ -1,12 +1,12 @@
 {
   "id": "osmanlica_q",
   "name": "Osmanlıca Q – Fonetik",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "locale": "tr-TR",
   "description": "Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi",
   "keys": [
     { "id": "K_Q", "label": "q", "base": "ڭ", "shift": "ڭ", "name": "sağır kef / nef" },
-    { "id": "K_W", "label": "w", "base": "ء", "shift": "ء", "altgr": "ؤ", "shift_altgr": "ئ", "name": "hemze" },
+    { "id": "K_W", "label": "w", "base": "ء", "shift": "ؤ", "altgr": "ئ", "name": "hemze / hemzeli vav / hemzeli ye" },
     { "id": "K_E", "label": "e", "base": "ا", "shift": "آ", "altgr": "أ", "shift_altgr": "إ", "name": "elif" },
     { "id": "K_R", "label": "r", "base": "ر", "shift": "ر", "name": "re" },
     { "id": "K_T", "label": "t", "base": "ت", "shift": "ط", "altgr": "ة", "name": "te / tı" },

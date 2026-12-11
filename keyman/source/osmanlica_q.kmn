@@ -5,7 +5,7 @@ store(&COPYRIGHT) 'MIT License, 2026 Osmanlıca Q contributors'
 store(&MESSAGE) 'Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi.'
 store(&TARGETS) 'any'
 store(&LAYOUTFILE) 'osmanlica_q.keyman-touch-layout'
-store(&KEYBOARDVERSION) '0.2.0'
+store(&KEYBOARDVERSION) '0.2.1'
 
 begin Unicode > use(main)
 
@@ -14,9 +14,8 @@ group(main) using keys
 + [K_Q] > U+06AD
 + [SHIFT K_Q] > U+06AD
 + [K_W] > U+0621
-+ [SHIFT K_W] > U+0621
-+ [RALT K_W] > U+0624
-+ [SHIFT RALT K_W] > U+0626
++ [SHIFT K_W] > U+0624
++ [RALT K_W] > U+0626
 + [K_E] > U+0627
 + [SHIFT K_E] > U+0622
 + [RALT K_E] > U+0623
