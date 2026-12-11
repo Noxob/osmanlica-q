@@ -1,0 +1,105 @@
+﻿c Generated from layout/layout.json; do not edit by hand.
+store(&VERSION) '15.0'
+store(&NAME) 'Osmanlıca Q – Fonetik'
+store(&COPYRIGHT) 'MIT License, 2026 Osmanlıca Q contributors'
+store(&MESSAGE) 'Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi.'
+store(&TARGETS) 'any'
+store(&LAYOUTFILE) 'osmanlica_q.keyman-touch-layout'
+store(&KEYBOARDVERSION) '0.1.0'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
++ [K_Q] > U+06AD
++ [SHIFT K_Q] > U+06AD
++ [K_W] > U+0621
++ [SHIFT K_W] > U+0621
++ [RALT K_W] > U+0624
++ [SHIFT RALT K_W] > U+0626
++ [K_E] > U+0627
++ [SHIFT K_E] > U+0622
++ [RALT K_E] > U+0623
++ [SHIFT RALT K_E] > U+0625
++ [K_R] > U+0631
++ [SHIFT K_R] > U+0631
++ [K_T] > U+062A
++ [SHIFT K_T] > U+0637
++ [RALT K_T] > U+0629
++ [K_Y] > U+06CC
++ [SHIFT K_Y] > U+06CC
++ [RALT K_Y] > U+0649
++ [K_U] > U+0648
++ [SHIFT K_U] > U+0648
++ [K_I] > U+06CC
++ [SHIFT K_I] > U+06CC
++ [K_O] > U+0648
++ [SHIFT K_O] > U+0648
++ [K_P] > U+067E
++ [SHIFT K_P] > U+067E
++ [K_LBRKT] > U+063A
++ [SHIFT K_LBRKT] > U+063A
++ [K_RBRKT] > U+0648
++ [SHIFT K_RBRKT] > U+0648
++ [K_A] > U+0639
++ [SHIFT K_A] > U+0639
++ [K_S] > U+0633
++ [SHIFT K_S] > U+062B
++ [RALT K_S] > U+0635
++ [K_D] > U+062F
++ [SHIFT K_D] > U+0636
++ [K_F] > U+0641
++ [SHIFT K_F] > U+0641
++ [K_G] > U+06AF
++ [SHIFT K_G] > U+06AF
++ [K_H] > U+0647
++ [SHIFT K_H] > U+062D
++ [K_J] > U+0698
++ [SHIFT K_J] > U+0698
++ [K_K] > U+0643
++ [SHIFT K_K] > U+0642
++ [K_L] > U+0644
++ [SHIFT K_L] > U+0644
++ [K_COLON] > U+0634
++ [SHIFT K_COLON] > U+0634
++ [K_QUOTE] > U+06CC
++ [SHIFT K_QUOTE] > U+06CC
++ [K_Z] > U+0632
++ [SHIFT K_Z] > U+0630
++ [RALT K_Z] > U+0638
++ [K_X] > U+062E
++ [SHIFT K_X] > U+062E
++ [K_C] > U+062C
++ [SHIFT K_C] > U+062C
++ [K_V] > U+0648
++ [SHIFT K_V] > U+0648
++ [K_B] > U+0628
++ [SHIFT K_B] > U+0628
++ [K_N] > U+0646
++ [SHIFT K_N] > U+0646
++ [K_M] > U+0645
++ [SHIFT K_M] > U+0645
++ [K_COMMA] > U+0648
++ [SHIFT K_COMMA] > U+0648
++ [K_PERIOD] > U+0686
++ [SHIFT K_PERIOD] > U+0686
++ [RALT K_1] > U+064E
++ [SHIFT RALT K_1] > U+0661
++ [RALT K_2] > U+064B
++ [SHIFT RALT K_2] > U+0662
++ [RALT K_3] > U+0650
++ [SHIFT RALT K_3] > U+0663
++ [RALT K_4] > U+064D
++ [SHIFT RALT K_4] > U+0664
++ [RALT K_5] > U+064F
++ [SHIFT RALT K_5] > U+0665
++ [RALT K_6] > U+064C
++ [SHIFT RALT K_6] > U+0666
++ [RALT K_7] > U+0652
++ [SHIFT RALT K_7] > U+0667
++ [RALT K_8] > U+0651
++ [SHIFT RALT K_8] > U+0668
++ [RALT K_9] > U+0670
++ [SHIFT RALT K_9] > U+0669
++ [RALT K_0] > U+0640
++ [SHIFT RALT K_0] > U+0660

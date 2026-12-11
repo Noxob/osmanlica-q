@@ -1,0 +1,523 @@
+{
+  "phone": {
+    "displayUnderlying": false,
+    "fontsize": "1.35em",
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "K_Q",
+                "text": "ڭ",
+                "hint": "q"
+              },
+              {
+                "id": "K_W",
+                "text": "ء",
+                "hint": "w",
+                "sk": [
+                  {
+                    "id": "U_0624",
+                    "text": "ؤ"
+                  },
+                  {
+                    "id": "U_0626",
+                    "text": "ئ"
+                  }
+                ]
+              },
+              {
+                "id": "K_E",
+                "text": "ا",
+                "hint": "e",
+                "sk": [
+                  {
+                    "id": "U_0622",
+                    "text": "آ"
+                  },
+                  {
+                    "id": "U_0623",
+                    "text": "أ"
+                  },
+                  {
+                    "id": "U_0625",
+                    "text": "إ"
+                  }
+                ]
+              },
+              {
+                "id": "K_R",
+                "text": "ر",
+                "hint": "r"
+              },
+              {
+                "id": "K_T",
+                "text": "ت",
+                "hint": "t",
+                "sk": [
+                  {
+                    "id": "U_0637",
+                    "text": "ط"
+                  },
+                  {
+                    "id": "U_0629",
+                    "text": "ة"
+                  }
+                ]
+              },
+              {
+                "id": "K_Y",
+                "text": "ی",
+                "hint": "y",
+                "sk": [
+                  {
+                    "id": "U_0649",
+                    "text": "ى"
+                  }
+                ]
+              },
+              {
+                "id": "K_U",
+                "text": "و",
+                "hint": "u"
+              },
+              {
+                "id": "K_I",
+                "text": "ی",
+                "hint": "ı"
+              },
+              {
+                "id": "K_O",
+                "text": "و",
+                "hint": "o"
+              },
+              {
+                "id": "K_P",
+                "text": "پ",
+                "hint": "p"
+              },
+              {
+                "id": "K_LBRKT",
+                "text": "غ",
+                "hint": "ğ"
+              },
+              {
+                "id": "K_RBRKT",
+                "text": "و",
+                "hint": "ü"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "K_A",
+                "text": "ع",
+                "hint": "a"
+              },
+              {
+                "id": "K_S",
+                "text": "س",
+                "hint": "s",
+                "sk": [
+                  {
+                    "id": "U_062B",
+                    "text": "ث"
+                  },
+                  {
+                    "id": "U_0635",
+                    "text": "ص"
+                  }
+                ]
+              },
+              {
+                "id": "K_D",
+                "text": "د",
+                "hint": "d",
+                "sk": [
+                  {
+                    "id": "U_0636",
+                    "text": "ض"
+                  }
+                ]
+              },
+              {
+                "id": "K_F",
+                "text": "ف",
+                "hint": "f"
+              },
+              {
+                "id": "K_G",
+                "text": "گ",
+                "hint": "g"
+              },
+              {
+                "id": "K_H",
+                "text": "ه",
+                "hint": "h",
+                "sk": [
+                  {
+                    "id": "U_062D",
+                    "text": "ح"
+                  }
+                ]
+              },
+              {
+                "id": "K_J",
+                "text": "ژ",
+                "hint": "j"
+              },
+              {
+                "id": "K_K",
+                "text": "ك",
+                "hint": "k",
+                "sk": [
+                  {
+                    "id": "U_0642",
+                    "text": "ق"
+                  }
+                ]
+              },
+              {
+                "id": "K_L",
+                "text": "ل",
+                "hint": "l"
+              },
+              {
+                "id": "K_COLON",
+                "text": "ش",
+                "hint": "ş"
+              },
+              {
+                "id": "K_QUOTE",
+                "text": "ی",
+                "hint": "i"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "K_Z",
+                "text": "ز",
+                "hint": "z",
+                "sk": [
+                  {
+                    "id": "U_0630",
+                    "text": "ذ"
+                  },
+                  {
+                    "id": "U_0638",
+                    "text": "ظ"
+                  }
+                ]
+              },
+              {
+                "id": "K_X",
+                "text": "خ",
+                "hint": "x"
+              },
+              {
+                "id": "K_C",
+                "text": "ج",
+                "hint": "c"
+              },
+              {
+                "id": "K_V",
+                "text": "و",
+                "hint": "v"
+              },
+              {
+                "id": "K_B",
+                "text": "ب",
+                "hint": "b"
+              },
+              {
+                "id": "K_N",
+                "text": "ن",
+                "hint": "n"
+              },
+              {
+                "id": "K_M",
+                "text": "م",
+                "hint": "m"
+              },
+              {
+                "id": "K_COMMA",
+                "text": "و",
+                "hint": "ö"
+              },
+              {
+                "id": "K_PERIOD",
+                "text": "چ",
+                "hint": "ç"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "width": 120,
+                "sp": 1
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "K_NUMERALS",
+                "text": "123",
+                "width": 140,
+                "sp": 1,
+                "nextlayer": "numeric"
+              },
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "width": 120,
+                "sp": 1
+              },
+              {
+                "id": "K_SPACE",
+                "text": "",
+                "width": 520
+              },
+              {
+                "id": "U_061F",
+                "text": "؟"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "width": 140,
+                "sp": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "numeric",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "U_0031",
+                "text": "1",
+                "sk": [
+                  {
+                    "id": "U_064E",
+                    "text": "َ"
+                  },
+                  {
+                    "id": "U_0661",
+                    "text": "١"
+                  }
+                ]
+              },
+              {
+                "id": "U_0032",
+                "text": "2",
+                "sk": [
+                  {
+                    "id": "U_064B",
+                    "text": "ً"
+                  },
+                  {
+                    "id": "U_0662",
+                    "text": "٢"
+                  }
+                ]
+              },
+              {
+                "id": "U_0033",
+                "text": "3",
+                "sk": [
+                  {
+                    "id": "U_0650",
+                    "text": "ِ"
+                  },
+                  {
+                    "id": "U_0663",
+                    "text": "٣"
+                  }
+                ]
+              },
+              {
+                "id": "U_0034",
+                "text": "4",
+                "sk": [
+                  {
+                    "id": "U_064D",
+                    "text": "ٍ"
+                  },
+                  {
+                    "id": "U_0664",
+                    "text": "٤"
+                  }
+                ]
+              },
+              {
+                "id": "U_0035",
+                "text": "5",
+                "sk": [
+                  {
+                    "id": "U_064F",
+                    "text": "ُ"
+                  },
+                  {
+                    "id": "U_0665",
+                    "text": "٥"
+                  }
+                ]
+              },
+              {
+                "id": "U_0036",
+                "text": "6",
+                "sk": [
+                  {
+                    "id": "U_064C",
+                    "text": "ٌ"
+                  },
+                  {
+                    "id": "U_0666",
+                    "text": "٦"
+                  }
+                ]
+              },
+              {
+                "id": "U_0037",
+                "text": "7",
+                "sk": [
+                  {
+                    "id": "U_0652",
+                    "text": "ْ"
+                  },
+                  {
+                    "id": "U_0667",
+                    "text": "٧"
+                  }
+                ]
+              },
+              {
+                "id": "U_0038",
+                "text": "8",
+                "sk": [
+                  {
+                    "id": "U_0651",
+                    "text": "ّ"
+                  },
+                  {
+                    "id": "U_0668",
+                    "text": "٨"
+                  }
+                ]
+              },
+              {
+                "id": "U_0039",
+                "text": "9",
+                "sk": [
+                  {
+                    "id": "U_0670",
+                    "text": "ٰ"
+                  },
+                  {
+                    "id": "U_0669",
+                    "text": "٩"
+                  }
+                ]
+              },
+              {
+                "id": "U_0030",
+                "text": "0",
+                "sk": [
+                  {
+                    "id": "U_0640",
+                    "text": "ـ"
+                  },
+                  {
+                    "id": "U_0660",
+                    "text": "٠"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "U_002E",
+                "text": "."
+              },
+              {
+                "id": "U_002C",
+                "text": ","
+              },
+              {
+                "id": "U_061B",
+                "text": "؛"
+              },
+              {
+                "id": "U_061F",
+                "text": "؟"
+              },
+              {
+                "id": "U_0028",
+                "text": "("
+              },
+              {
+                "id": "U_0029",
+                "text": ")"
+              },
+              {
+                "id": "U_002D",
+                "text": "-"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "width": 120,
+                "sp": 1
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "K_SYMBOLS",
+                "text": "ABC",
+                "width": 140,
+                "sp": 1,
+                "nextlayer": "default"
+              },
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "width": 120,
+                "sp": 1
+              },
+              {
+                "id": "K_SPACE",
+                "text": "",
+                "width": 520
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "width": 140,
+                "sp": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

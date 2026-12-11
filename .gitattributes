@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.yml text eol=lf
+*.kmn text eol=lf
+*.kps text eol=lf
+*.htm text eol=lf
+windows/*.klc binary

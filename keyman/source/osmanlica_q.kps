@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <WelcomeFile>welcome.htm</WelcomeFile>
+    <FollowKeyboardVersion/>
+  </Options>
+  <Info>
+    <Name URL="">Osmanlıca Q – Fonetik</Name>
+    <Copyright URL="">MIT License, 2026 Osmanlıca Q contributors</Copyright>
+    <Author URL="">Osmanlıca Q contributors</Author>
+    <Version URL="">0.1.0</Version>
+    <Description URL="">Türkçe Q kas hafızasını koruyan fonetik Osmanlı Türkçesi klavyesi.</Description>
+  </Info>
+  <Files>
+    <File>
+      <Name>../build/osmanlica_q.kmx</Name>
+      <Description>Desktop keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>../build/osmanlica_q.js</Name>
+      <Description>Web and mobile keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+      <Description>Kurulum öncesi bilgi</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>Kullanım kılavuzu</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <ID>osmanlica_q</ID>
+      <Languages>
+        <Language ID="ota">Ottoman Turkish</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+  <Strings/>
+</Package>

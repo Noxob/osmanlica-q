@@ -1,0 +1,9 @@
+build/
+keyman/build/
+windows/build/
+__pycache__/
+*.py[cod]
+*.kmx
+*.kmp
+*.js
+!tools/*.js

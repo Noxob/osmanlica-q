@@ -1,0 +1,35 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  keyman:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate sources
+        run: python tools/generate.py
+      - name: Test mapping
+        run: python -m unittest discover -s tests -v
+      - name: Install Keyman compiler
+        run: npm install -g @keymanapp/kmc@18.0.255
+      - name: Build keyboard and package
+        shell: pwsh
+        run: tools/build-keyman.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osmanlica-q-keyman
+          path: |
+            keyman/build/osmanlica_q.kmp
+            keyman/build/osmanlica_q.kmx
+            keyman/build/osmanlica_q.js
+            windows/osmanlica_q.klc
