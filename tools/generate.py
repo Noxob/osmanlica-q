@@ -243,7 +243,7 @@ def main() -> None:
     generate_keyman(data)
     generate_touch_layout(data)
     generate_docs(data)
-    print(f"Generated keyboard sources for {data['name']} {data['version']}")
+    print(f"Generated keyboard sources for {data['id']} {data['version']}")
 
 
 if __name__ == "__main__":
